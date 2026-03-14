@@ -1,0 +1,1 @@
+cmd_/home/topeet/Linux/Hi3516CV610_SDK/smp/a7_linux/temp/source/interdrv/ot_adc/Module.symvers := sed 's/ko$$/o/' /home/topeet/Linux/Hi3516CV610_SDK/smp/a7_linux/temp/source/interdrv/ot_adc/modules.order | scripts/mod/modpost    -w -o /home/topeet/Linux/Hi3516CV610_SDK/smp/a7_linux/temp/source/interdrv/ot_adc/Module.symvers -e -i Module.symvers   -T -

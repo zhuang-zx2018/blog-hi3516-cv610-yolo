@@ -1,0 +1,14 @@
+#! /bin/sh
+
+ifconfig eth0 192.168.1.222 netmask 255.255.255.0
+route add default gw 192.168.1.1
+cd /topeet_test/
+./start_uvc.sh sc4336p 
+sleep 1
+
+# 设置蜂鸣器PWM引脚复用
+bspmm 0x1113003c 0x1107
+
+# 设置DHT11 引脚复用
+bspmm 0x11130044 0x00001172
+insmod /topeet_test/dht11.ko

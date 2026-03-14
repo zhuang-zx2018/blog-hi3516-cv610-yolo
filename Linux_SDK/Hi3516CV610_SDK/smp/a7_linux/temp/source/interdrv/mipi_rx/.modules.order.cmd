@@ -1,0 +1,1 @@
+cmd_/home/topeet/Linux/Hi3516CV610_SDK/smp/a7_linux/temp/source/interdrv/mipi_rx/modules.order := {   echo /home/topeet/Linux/Hi3516CV610_SDK/smp/a7_linux/temp/source/interdrv/mipi_rx/ot_mipi_rx.ko; :; } | awk '!x[$$0]++' - > /home/topeet/Linux/Hi3516CV610_SDK/smp/a7_linux/temp/source/interdrv/mipi_rx/modules.order
