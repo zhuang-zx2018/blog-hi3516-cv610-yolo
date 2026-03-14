@@ -6,9 +6,7 @@
 
 ## 0. 集成工作包
 
-通过网盘分享的文件：Hi3516CV610ModuleWorkSpace.7z
-链接: https://pan.baidu.com/s/1y5WE5NFeOKwIwvzVxMRJkg?pwd=tfyg 提取码: tfyg 
---来自百度网盘超级会员v8的分享
+暂不公开
 
 ## 1. 文档阅读导航 (Reading Guide)
 
